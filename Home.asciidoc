@@ -1,0 +1,6 @@
+Hello, welcome to the Official Wiki of GhaztlyX.
+
+What is GhaztlyX?
+GhaztlyX is a custom executor using the WeAreDevs api.
+How do I download it?
+It's simple, Just go to the releases page and click on all files. Make sure to put them in a folder so they don't get lost.
